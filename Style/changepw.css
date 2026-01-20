@@ -1,0 +1,138 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@200;300;400;500;600;700;800;900;1000&family=Roboto:wght@300;400;500;700&display=swap");
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+    background-image: url(../Image/background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#header {
+  background-color: #333; /* Set a background color */
+  color: #fff; /* Set text color */
+  padding: 10px 0; /* Add some padding */
+}
+
+#navbar {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+#navbar li {
+  display: inline;
+}
+
+#navbar li a {
+  color: #fff;
+  text-decoration: none;
+  padding: 10px;
+}
+
+#navbar li a.active {
+  background-color: #666; /* Set a background color */
+  border-radius: 5px; /* Add border-radius */
+}
+
+#navbar li a:hover {
+    background-color: #4CAF50; /* Green */
+    color: white;
+  }
+
+.content {
+  margin: 20px auto; /* Center the content */
+  width: 40%; /* Set a width for the content */
+  background-color: #fff; /* Set a background color */
+  padding: 20px; /* Add some padding */
+  border-radius: 10px; /* Add border-radius */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Add a box shadow */
+}
+
+.form-container {
+    margin-top: 70px;
+ }
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-label {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  display: block;
+  color: #333; /* Set text color */
+}
+
+.form-control {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+  background-color: #f8f8f8; /* Set a background color */
+  color: #333; /* Set text color */
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  color: #fff;
+}
+
+.btn-secondary {
+  background-color: #6c757d;
+  color: #fff;
+}
+
+.btn-primary:hover,
+.btn-secondary:hover {
+  opacity: 0.8;
+}
+
+.btn:hover {
+    background-color: #4CAF50; /* Green */
+    color: white;
+  }
+
+  .user-info {
+    margin-top: -20px;
+    margin-bottom: -80px;
+    position: relative ;
+  }
+  
+  .user-info img {
+    padding: 12px 24px 6px;
+    border-radius: 50%;
+    height: 57%;
+    width: 40%;
+    margin-left: 175px;
+  }
+  
+  .user-info p {
+    color: #000000;
+    font-size: clamp(0.8rem, 3vw, 1rem);
+    font-weight: 500;
+    text-align: center;
+    line-height: 1;
+    padding: 0 6px 32px;
+  }
+  
+  .user-info a {
+    margin-top: 20px;
+    font-size: 20px;
+    margin-left: 10px;
+  }
